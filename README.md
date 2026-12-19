@@ -56,7 +56,7 @@ diagnostic to stderr and terminates with a failure exit code. Closing stdin is
 the caller's cancellation mechanism; callers may also terminate the isolated
 worker process when cancelling an in-flight decompilation.
 
-Feel free to [report any issues](https://github.com/marsinator358/luajit-decompiler-v2/issues/new) you have.
+Feel free to [report any issues](https://github.com/Neillife/luajit-decompiler-v2/issues/new) you have.
 
 ## TODO
 
